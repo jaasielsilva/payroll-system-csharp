@@ -96,23 +96,6 @@ Tax Salary: 610.00
 
 Net Salary: 5490.00
 ```
-## 📸 Screenshots
-
-### Employee Registration
-
-![Employee Registrationation.png.png
-
----
-
-### Employee List
-
-Images/employee-list.png.png
-
----
-
-### Payroll Processing
-
-Images/payroll-processing.png.png
 
 ## Author
 
