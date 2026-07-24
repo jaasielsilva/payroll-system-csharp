@@ -1,58 +1,75 @@
-# Payroll System
+# 💰 Payroll System
 
-A payroll management system developed in C# using Object-Oriented Programming concepts.
+![.NET](https://img.shields.io/badge/.NET-10.0-512BD4?style=flat&logo=dotnet)
+![C#](https://img.shields.io/badge/C%23-OOP-239120?style=flat&logo=csharp)
+![Status](https://img.shields.io/badge/status-concluído-brightgreen)
 
-## About the Project
+Sistema de gestão de folha de pagamento desenvolvido em **C#**, aplicando conceitos de **Programação Orientada a Objetos**. O projeto permite cadastrar funcionários, buscá-los por CPF e calcular a folha de pagamento de acordo com a categoria de cada um.
 
-This project simulates a payroll system capable of registering employees, searching them by CPF, and calculating payroll information according to the employee category.
+## 📑 Sumário
 
-The system supports different employee types and applies specific business rules for each one.
+- [Sobre o Projeto](#-sobre-o-projeto)
+- [Funcionalidades](#-funcionalidades)
+- [Categorias de Funcionário](#-categorias-de-funcionário)
+- [Conceitos Aplicados](#-conceitos-aplicados)
+- [Estrutura do Projeto](#-estrutura-do-projeto)
+- [Como Executar](#-como-executar)
+- [Exemplo de Uso](#-exemplo-de-uso)
+- [Autor](#-autor)
 
-## Features
+## 📖 Sobre o Projeto
 
-- Employee registration
-- Employee search by CPF
-- Payroll processing
-- Gross salary calculation
-- Tax calculation
-- Net salary calculation
-- Employee management
+Este projeto simula um sistema de folha de pagamento capaz de:
 
-## Employee Categories
+- Registrar funcionários de diferentes categorias
+- Buscar funcionários pelo CPF
+- Calcular salário bruto, impostos e salário líquido conforme regras específicas de cada categoria
+
+## ✨ Funcionalidades
+
+- Cadastro de funcionários
+- Busca de funcionário por CPF
+- Processamento da folha de pagamento
+- Cálculo de salário bruto
+- Cálculo de imposto
+- Cálculo de salário líquido
+- Gerenciamento da lista de funcionários
+
+## 🧑‍💼 Categorias de Funcionário
 
 ### CLT
 
-- Base Salary
-- Food Voucher
-- Transport Voucher
-- 10% Tax
+- Salário base
+- Vale-alimentação
+- Vale-transporte
+- Imposto de 10%
 
 ### PJ
 
-- Value Per Hour
-- Hours Worked
-- 5% Tax
+- Valor por hora
+- Horas trabalhadas
+- Imposto de 5%
 
-### Manager
+### Gerente (Manager)
 
-- Base Salary
-- Management Bonus
-- 15% Tax
+- Salário base
+- Bônus de gestão
+- Imposto de 15%
 
-## Concepts Applied
+## 🧠 Conceitos Aplicados
 
-- Object-Oriented Programming (OOP)
-- Encapsulation
-- Inheritance
-- Polymorphism
+- Programação Orientada a Objetos (POO)
+- Encapsulamento
+- Herança
+- Polimorfismo
 - Interfaces
-- Dependency Injection
-- Custom Exceptions
-- Service Layer
-- Collections (`List<T>`)
-- Business Rules
+- Injeção de dependência
+- Exceções customizadas
+- Camada de serviço (Service Layer)
+- Coleções (`List<T>`)
+- Regras de negócio
 
-## Project Structure
+## 🗂 Estrutura do Projeto
 
 ```text
 Entities
@@ -76,29 +93,40 @@ Exceptions
 Enums
 ```
 
-## Example
+## ▶️ Como Executar
 
-Employee:
+Pré-requisitos: [.NET SDK 10.0](https://dotnet.microsoft.com/download) instalado.
+
+```bash
+# clone o repositório
+git clone https://github.com/<seu-usuario>/payroll-system-csharp.git
+cd payroll-system-csharp
+
+# execute o projeto
+dotnet run
+```
+
+## 💻 Exemplo de Uso
+
+**Funcionário:**
 
 ```text
-Name: John Smith
+Nome: John Smith
 CPF: 12345678901
-Department: INFORMATION_TECHNOLOGY
-Category: CLT
+Departamento: INFORMATION_TECHNOLOGY
+Categoria: CLT
 ```
 
-Payroll Result:
+**Resultado da folha:**
 
 ```text
-Gross Salary: 6100.00
-
-Tax Salary: 610.00
-
-Net Salary: 5490.00
+Salário Bruto: 6100.00
+Imposto: 610.00
+Salário Líquido: 5490.00
 ```
 
-## Author
+## 👤 Autor
 
-Guilherme Da Silva Ribeiro
+**Guilherme Da Silva Ribeiro**
 
-Systems Analyst Junior
+Analista de Sistemas Júnior
